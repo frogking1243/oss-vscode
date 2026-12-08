@@ -1,1 +1,17 @@
-#My repository created by VSCode
+# 1. 오픈소스 소프트웨어
+- 오픈소스 라이선스 종류 : GPL, Apache License, MIT, BSD, CC, MPL, AGPL
+- 오픈소스 형태의 운영체제 : 리눅스(Ubuntu, RHEL, CentOS, Fedora)
+- 개발 시 활용되는 관리 시스템 : Git/GitHub, Gitlab
+# 2. 리눅스
+## 2.1. 명령어 종류
+1. 파일 관리 :
+2. 쉘 :
+3. 파일 액세스 관리 :
+4. 패키지 관리 :
+5. 아카이빙/압축 :
+6. 프로세스 :
+7. 시스템 사용자 관리
+ - 사용자 : - (①)
+ - 그룹 : - (①)
+8. 파일 시스템 관리 :
+9. 네트워크 관리 :
